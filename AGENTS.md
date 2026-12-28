@@ -22,6 +22,7 @@ Site institucional de página única da Serena Odontologia (Centro de Guarulhos/
 ## Estrutura
 
 - `index.html` — o site completo.
+- `backup/index-antes-da-v2.html` — versão que estava no ar até 28/12/2026.
 - `backup/index-v1-original.html` — modelo original antes das melhorias, preservado intacto como referência.
 - `modelos/` — modelos de site/página de referência guardados para reaproveitar (ver `modelos/LEIA-ME.md`).
 - `artifacts/` — prints de verificação gerados durante o trabalho; não versionado.
